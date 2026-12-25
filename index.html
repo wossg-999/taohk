@@ -1,128 +1,273 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Hongkang Tao</title>
-  <meta name="description" content="A simple, whitespace theme for academics. Based on al-folio design.">
-  <link rel="shortcut icon" href="/assets/img/favicon.ico">
-  <link rel="stylesheet" href="/assets/css/main.css">
-  <link rel="canonical" href="/">
-  <style>
-    /* 新增 CSS 样式 */
-    .page-content {
-      display: block;
-      margin: 0 auto; /* 内容在页面宽度上居中 */
-      max-width: 800px; /* 设置内容的最大宽度 */
-      padding: 20px; /* 添加内边距 */
-      text-align: left; /* 保持文本左对齐 */
-    }
-
-    .footer {
-      position: fixed; /* 固定到页面底部 */
-      bottom: 0;
-      width: 100%; /* 占据全宽 */
-      background-color: #f5f5f5; /* 浅灰色背景 */
-      text-align: center; /* 文本居中 */
-      padding: 10px 0; /* 添加上下内边距 */
-      font-size: 14px; /* 设置字体大小 */
-      color: #424242; /* 字体颜色 */
-    }
-
-    .footer a {
-      color: #00369f; /* 链接颜色 */
-      text-decoration: none; /* 去掉下划线 */
-    }
-
-    .footer a:hover {
-      text-decoration: underline; /* 鼠标悬停时显示下划线 */
-    }
-  </style>
+  <meta name="author" content="Hongkang Tao" />
+  <meta name="description" content="Hongkang Tao — Ph.D. Student at HUST researching deployment-safe autonomous navigation bridging vision-language navigation and unstructured off-road robotics." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./assets/css/style.css" />
 </head>
-
 <body>
-  <header class="site-header">
-    <div class="wrapper">
-      <nav class="site-nav">
-        <input type="checkbox" id="nav-trigger" class="nav-trigger" />
-        <label for="nav-trigger">
-          <span class="menu-icon">
-            <svg viewBox="0 0 18 15" width="18px" height="15px">
-              <path fill="#424242" d="M18,1.484c0,0.82-0.665,1.484-1.484,1.484H1.484C0.665,2.969,0,2.304,0,1.484V0C0,0.665,0.665,0,1.484,0h15.031C17.335,0,18,0.665,18,1.484z" />
-              <path fill="#424242" d="M18,7.516C18,8.335,17.335,9,16.516,9H1.484C0.665,9,0,8.335,0,7.516V6.031c0-0.82,0.665-1.484,1.484-1.484h15.031C17.335,6.031,18,6.696,18,7.516z" />
-              <path fill="#424242" d="M18,13.516C18,14.335,17.335,15,16.516,15H1.484C0.665,15,0,14.335,0,13.516v-1.484c0-0.82,0.665-1.484,1.484-1.484h15.031C17.335,12.031,18,12.696,18,13.516z" />
-            </svg>
-          </span>
-        </label>
-      </nav>
-    </div>
-  </header>
+  <main class="container">
 
-  <div class="page-content">
-    <div class="wrapper">
-      <div class="post">
-        <header class="post-header">
-          <h1 class="post-title">Hongkang <strong>Tao</strong></h1>
-          <h5 class="post-description">School of Mechanical Science and Engineering, Huazhong University of Science and Technology, Wuhan, China</h5>
-        </header>
+    <!-- ===================================================================
+         1. TOP HERO: BIO + PROFILE PHOTO + QUICK LINKS
+         =================================================================== -->
+    <section class="hero" id="about">
+      <div class="hero-text">
+        <h1 class="name">Hongkang Tao <span class="cn-name">涛洪康</span></h1>
+        <p class="affiliation">
+          Ph.D. Student, School of Mechanical Science and Engineering<br />
+          Huazhong University of Science and Technology (HUST), Wuhan, China
+        </p>
 
-        <article class="post-content clearfix">
-          <div class="profile col profile_img right">
-            <img class="one" src="/assets/img/prof_pic.png" alt="Profile Picture">
+        <p class="bio">
+          I am a Ph.D. student at HUST (starting 2025) working on
+          <strong>deployment-safe autonomous robot navigation</strong>. My research bridges
+          <strong>high-level vision-language &amp; open-vocabulary navigation (VLN / ObjectNav)</strong>
+          with <strong>low-level unstructured off-road traversability</strong>.
+        </p>
+        <p class="bio">
+          Rather than optimizing benchmarks under idealized simulator assumptions, I study how
+          learning-based navigation stacks fail on real robots—through visual memory contamination,
+          absent targets, and dynamic-object poisoning of self-calibration—and build lightweight,
+          statistically grounded safeguards verified on physical ground robots.
+        </p>
+        <p class="bio visiting-note">
+          I am actively seeking a <strong>6–12 month visiting Ph.D. research opportunity</strong>
+          (Summer/Fall 2027) in embodied navigation, field robotics, or safe autonomy.
+        </p>
+
+        <nav class="links" aria-label="Profile links">
+          <a href="mailto:taohk@ieee.org">Email</a>
+          <span class="sep">/</span>
+          <a href="./assets/cv/Hongkang_Tao_CV.pdf" target="_blank" rel="noopener">CV</a>
+          <span class="sep">/</span>
+          <!-- TODO: Replace with your actual GitHub, Google Scholar, and YouTube channel URLs -->
+          <a href="https://github.com/taohk" target="_blank" rel="noopener">GitHub</a>
+          <span class="sep">/</span>
+          <a href="https://scholar.google.com/" target="_blank" rel="noopener">Google Scholar</a>
+          <span class="sep">/</span>
+          <a href="https://www.youtube.com/" target="_blank" rel="noopener">YouTube</a>
+        </nav>
+      </div>
+
+      <div class="hero-photo">
+        <!-- TODO: Replace profile_placeholder.svg with your real headshot (e.g. ./assets/img/profile.jpg) -->
+        <img src="./assets/img/profile_placeholder.svg" alt="Hongkang Tao portrait" />
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         2. FEATURED 60-90s REAL-ROBOT HIGHLIGHT REEL
+         =================================================================== -->
+    <section class="section" id="reel">
+      <h2>Research Highlight Reel <span class="section-sub">(60–90s Real-Robot Demos)</span></h2>
+      <p class="section-intro">
+        Side-by-side real-robot comparisons on an AgileX Scout Mini (RGB-D + 3D LiDAR) across
+        recovery-guarded video VLN, absent-target open-vocabulary search, and dynamic-follower traversability.
+      </p>
+
+      <!--
+        HOW TO ACTIVATE YOUR YOUTUBE HIGHLIGHT REEL:
+        1. Upload your 60-90s reel to YouTube (Unlisted or Public) and copy its 11-character VIDEO_ID
+           (from https://youtu.be/VIDEO_ID).
+        2. Delete the <div class="video-placeholder">...</div> block below and uncomment the <iframe> block.
+      -->
+      <div class="video-wrapper">
+        <!--
+        <iframe
+          src="https://www.youtube.com/embed/REPLACE_WITH_YOUR_REEL_ID?rel=0"
+          title="Hongkang Tao — Real-Robot Navigation Highlight Reel"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+          allowfullscreen
+          loading="lazy">
+        </iframe>
+        -->
+        <div class="video-placeholder">
+          <div class="video-placeholder-inner">
+            <span class="play-badge">▶</span>
+            <p class="vp-title">90-Second Real-Robot Demo Reel (Coming Soon)</p>
+            <p class="vp-desc">
+              Upload your Unlisted YouTube reel and replace <code>REPLACE_WITH_YOUR_REEL_ID</code> in <code>index.html</code>.
+            </p>
           </div>
-          <p> I entered the School of Mechanical Science & Engineering at Huazhong University of Science and Technology in 2025 to pursue a PhD degree. <p>
+        </div>
+      </div>
+    </section>
 
-          <p> My research interests include object detection, perception and decision-making for autonomous driving in complex off-road environments, as well as neural network compression and lightweight model design. I am committed to developing highly robust object detection and multimodal perception methods for unstructured and dynamic scenes, and I investigate pruning, sparsity learning, and structural optimization techniques to improve the deployment efficiency and real-time performance of perception models on edge devices and practical systems. In addition, I explore autonomous 3D scene reconstruction based on 3D Gaussian Splatting, with further extensions to UAV target tracking and cooperative air–ground perception and intelligent decision-making for unmanned ground vehicles and aerial platforms.</p>
+    <!-- ===================================================================
+         3. RESEARCH & MANUSCRIPTS
+         =================================================================== -->
+    <section class="section" id="research">
+      <h2>Selected Research &amp; Manuscripts</h2>
+      <p class="section-intro">
+        Work spanning the full navigation stack—from frozen video VLN policy memory and VLM open-vocabulary search
+        down to self-supervised off-road traversability. Full manuscripts under double-blind review are available upon request.
+      </p>
 
-          <p>Email: <a href="mailto:taohk@ieee.org">taohk@ieee.org</a><br />
-            Address: School of Mechanical Science & Engineering, Huazhong University of Science and Technology, Wuhan, China</p>
+      <div class="paper-list">
 
-          <div class="news">
-            <h3>News</h3>
-            <table>
-              <tr>
-                <td class="date">Apr 5, 2024</td>
-                <td class="announcement">...</td>
-              </tr>
-            </table>
+        <!-- Paper 1: Source Filtering -->
+        <article class="paper-item">
+          <div class="paper-thumb">
+            <img src="./assets/img/paper_source_filtering.png" alt="Source Filtering overview diagram" loading="lazy" />
           </div>
-
-          <div class="projects">
-            <h3>Projects</h3>
-            <div class="img_row">
-              <img class="col one left" src="/assets/img/ijcvyin2024.png" alt="Project Image">
-              <div class="col two left">
-                <strong><font color="#00369f">A Survey on, 2024<br />
-                  [<a href="https://arxiv.org/abs/">Paper</a>]</p>
-              </div>
-            </div>
+          <div class="paper-body">
+            <h3 class="paper-title">
+              Whose Frames Are These? Source Filtering for Video Navigation Policies Under External Recovery
+            </h3>
+            <p class="paper-authors">
+              <strong>Hongkang Tao</strong>, <span class="muted">et al.</span>
+            </p>
+            <p class="paper-venue">
+              <span class="status-tag">Under Review · IEEE RA-L</span>
+              <span class="layer-tag">Video VLN Runtime</span>
+            </p>
+            <p class="paper-summary">
+              Shows that external recovery frames occupy the newest history slot at 92% of handbacks and trigger
+              57.5% copycat turn echoes; introduces a training-free, 2.4&nbsp;&mu;s provenance gate lifting SR by
+              +2.8–3.5&nbsp;pp across AwareVLN and Uni-NaVid, verified in 36 blinded Scout Mini robot trials.
+            </p>
+            <p class="paper-links">
+              <!-- TODO: Replace with your Unlisted YouTube URL for Paper 1 -->
+              <a href="#reel" title="Replace with YouTube demo URL">Demo Video</a>
+              <span class="sep">/</span>
+              <a href="mailto:taohk@ieee.org?subject=Manuscript%20Request%3A%20Source%20Filtering">Manuscript (Upon Request)</a>
+            </p>
           </div>
         </article>
+
+        <!-- Paper 2: ABSENTNAV -->
+        <article class="paper-item">
+          <div class="paper-thumb">
+            <img src="./assets/img/paper_absentnav.png" alt="ABSENTNAV overview diagram" loading="lazy" />
+          </div>
+          <div class="paper-body">
+            <h3 class="paper-title">
+              Knowing When It Is Not There: Absent-Target-Aware Open-Vocabulary Object Search with VLM Stop Vetoes and Calibrated Give-Up
+            </h3>
+            <p class="paper-authors">
+              <strong>Hongkang Tao</strong>, <span class="muted">et al.</span>
+            </p>
+            <p class="paper-venue">
+              <span class="status-tag">Manuscript · 2026</span>
+              <span class="layer-tag">Open-Vocab ObjectNav</span>
+            </p>
+            <p class="paper-summary">
+              Pairs a three-view VLM stop veto and 3D spatial veto memory with a conformal-calibrated give-up rule
+              requiring no floor plan, cutting absent-target false stops from 33.3% to 6.0% and ending 72% of absent
+              runs early within statistical lost-success bounds.
+            </p>
+            <p class="paper-links">
+              <!-- TODO: Replace with your Unlisted YouTube URL for Paper 2 -->
+              <a href="#reel" title="Replace with YouTube demo URL">Demo Video</a>
+              <span class="sep">/</span>
+              <a href="mailto:taohk@ieee.org?subject=Manuscript%20Request%3A%20ABSENTNAV">Manuscript (Upon Request)</a>
+            </p>
+          </div>
+        </article>
+
+        <!-- Paper 3: Poisoned Footprints -->
+        <article class="paper-item">
+          <div class="paper-thumb">
+            <img src="./assets/img/paper_poisoned_footprints.png" alt="Poisoned Footprints traversability diagram" loading="lazy" />
+          </div>
+          <div class="paper-body">
+            <h3 class="paper-title">
+              Poisoned Footprints: Dynamic-Object Contamination of Self-Calibrated Traversability Thresholds and a Label-Free Admission Gate
+            </h3>
+            <p class="paper-authors">
+              <strong>Hongkang Tao</strong>, <span class="muted">et al.</span>
+            </p>
+            <p class="paper-venue">
+              <span class="status-tag">Manuscript · 2026</span>
+              <span class="layer-tag">Off-Road Traversability</span>
+            </p>
+            <p class="paper-summary">
+              Proves a sharp Huber-mixture breakdown rule (<em>c&middot;a &gt; &epsilon;</em>) for dynamic contamination in
+              footprint self-calibration and presents a causal CPU-only (26&nbsp;ms/frame) admission gate achieving
+              0/240 vs. 240/240 emergency-stop collisions and cutting 0.5–1.4&nbsp;m real-robot shifts to &le;53&nbsp;mm.
+            </p>
+            <p class="paper-links">
+              <!-- TODO: Replace with your Unlisted YouTube URL for Paper 3 -->
+              <a href="#reel" title="Replace with YouTube demo URL">Demo Video</a>
+              <span class="sep">/</span>
+              <a href="mailto:taohk@ieee.org?subject=Manuscript%20Request%3A%20Poisoned%20Footprints">Manuscript (Upon Request)</a>
+            </p>
+          </div>
+        </article>
+
       </div>
-    </div>
-  </div>
 
-  <footer class="footer">
-    &copy; Copyright 2024 Hongkang Tao. Powered by <a href="http://jekyllrb.com/" target="_blank">Jekyll</a> with <a href="https://github.com/alshedivat/al-folio">al-folio</a> theme. Hosted by <a href="https://pages.github.com/" target="_blank">GitHub Pages</a>.
-  </footer>
+      <!-- Ongoing Bridge Projects -->
+      <div class="ongoing-box">
+        <h3>Ongoing Directions (2026–2027)</h3>
+        <ul>
+          <li>
+            <strong>Bridging Vision-Language Navigation and Unstructured Off-Road Autonomy:</strong>
+            <!-- TODO: Replace with 1-sentence description of your 1st ongoing work -->
+            Extending semantic instruction following and runtime safety gating from indoor VLN stacks to unstructured outdoor terrain with real-time traversability awareness.
+          </li>
+          <li>
+            <strong>[Ongoing Project 2]:</strong>
+            <!-- TODO: Replace with 1-sentence description of your 2nd ongoing work -->
+            Brief one-sentence description of your second in-progress project and hardware validation plan.
+          </li>
+        </ul>
+      </div>
+    </section>
 
-  <!-- Load jQuery -->
-  <script src="//code.jquery.com/jquery-1.12.4.min.js"></script>
-  <script src="/assets/js/common.js"></script>
+    <!-- ===================================================================
+         4. NEWS & EDUCATION
+         =================================================================== -->
+    <section class="section two-col" id="background">
+      <div>
+        <h2>News</h2>
+        <ul class="news-list">
+          <li>
+            <span class="news-date">2026.12</span>
+            <span>Seeking a 6–12 month visiting Ph.D. position starting Summer/Fall 2027.</span>
+          </li>
+          <li>
+            <span class="news-date">2026</span>
+            <span>Completed real-robot evaluations for <em>Source Filtering</em>, <em>ABSENTNAV</em>, and <em>Poisoned Footprints</em> on AgileX Scout Mini.</span>
+          </li>
+          <li>
+            <span class="news-date">2025.09</span>
+            <span>Started Ph.D. in Mechanical Engineering (Robotics) at HUST.</span>
+          </li>
+        </ul>
+      </div>
 
-  <!-- Load KaTeX -->
-  <link rel="stylesheet" href="//cdnjs.cloudflare.com/ajax/libs/KaTeX/0.9.0/katex.min.css">
-  <script src="//cdnjs.cloudflare.com/ajax/libs/KaTeX/0.9.0/katex.min.js"></script>
-  <script src="/assets/js/katex.js"></script>
+      <div>
+        <h2>Education</h2>
+        <ul class="edu-list">
+          <li>
+            <strong>Huazhong University of Science and Technology (HUST)</strong><br />
+            <span class="muted">Ph.D. Student, School of Mechanical Science and Engineering · 2025 – Present</span>
+          </li>
+          <!-- TODO: Uncomment and fill in your prior B.S. / M.S. degree
+          <li>
+            <strong>[Previous University]</strong><br />
+            <span class="muted">[B.S. / M.S.] in [Major] · 20XX – 2025</span>
+          </li>
+          -->
+        </ul>
+      </div>
+    </section>
 
-  <!-- Custom Fonts -->
-  <link rel="stylesheet" href="/assets/css/fontawesome-all.min.css">
-  <link rel="stylesheet" href="/assets/css/academicons.min.css">
+    <footer class="footer">
+      <p>
+        &copy; 2026 Hongkang Tao · Last updated Dec 2026 ·
+        Layout inspired by <a href="https://jonbarron.info/" target="_blank" rel="noopener">Jon Barron</a>.
+      </p>
+    </footer>
+
+  </main>
 </body>
-
 </html>
-
-
-

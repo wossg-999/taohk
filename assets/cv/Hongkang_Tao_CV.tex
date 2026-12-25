@@ -1,0 +1,194 @@
+\documentclass[10pt,letterpaper]{article}
+
+% ==============================================================================
+% Academic CV for Hongkang Tao (Robotics / Autonomous Navigation)
+% Compiles cleanly with pdflatex or xelatex (TeX Live / Overleaf)
+% ==============================================================================
+
+\usepackage[margin=0.6in, top=0.52in, bottom=0.55in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{mathpazo}           % Crisp Palatino serif widely used in academic CVs
+\usepackage{microtype}
+\usepackage{enumitem}
+\usepackage{titlesec}
+\usepackage{tabularx}
+\usepackage{xcolor}
+\usepackage[hidelinks]{hyperref}
+
+% Colors
+\definecolor{accent}{HTML}{174A8B}
+\definecolor{muted}{HTML}{555555}
+\definecolor{rulegray}{HTML}{CCCCCC}
+
+\hypersetup{
+  colorlinks=true,
+  urlcolor=accent,
+  linkcolor=accent,
+  citecolor=accent,
+  pdftitle={Hongkang Tao - Curriculum Vitae},
+  pdfauthor={Hongkang Tao}
+}
+
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+
+% Section formatting
+\titleformat{\section}
+  {\large\bfseries\color{accent}\scshape}
+  {}
+  {0pt}
+  {}
+  [\vspace{1.5pt}{\color{rulegray}\titlerule[0.6pt]}]
+\titlespacing*{\section}{0pt}{10pt}{5pt}
+
+% Compact list settings
+\setlist[itemize]{
+  leftmargin=1.25em,
+  itemsep=1.5pt,
+  topsep=2pt,
+  parsep=0pt,
+  partopsep=0pt
+}
+
+% Helper macros
+\newcommand{\cvlink}[2]{\href{#1}{\textcolor{accent}{#2}}}
+\newcommand{\me}{\textbf{Hongkang Tao}}
+\newcommand{\badge}[1]{\textcolor{muted}{\textit{#1}}}
+
+\begin{document}
+
+% ==============================================================================
+% HEADER
+% ==============================================================================
+\begin{center}
+  {\LARGE\bfseries Hongkang Tao}\\[4pt]
+  {\small
+    Ph.D. Student, School of Mechanical Science and Engineering, Huazhong University of Science and Technology (HUST)\\[2pt]
+    \cvlink{mailto:taohk@ieee.org}{taohk@ieee.org}
+    \;\textbar\;
+    \cvlink{https://taohk.github.io}{taohk.github.io}
+    \;\textbar\;
+    % TODO: Replace with your actual GitHub, Google Scholar, and YouTube links
+    \cvlink{https://github.com/taohk}{GitHub}
+    \;\textbar\;
+    \cvlink{https://scholar.google.com/}{Google Scholar}
+    \;\textbar\;
+    \cvlink{https://youtube.com/}{Robot Demo Videos}
+  }
+\end{center}
+
+\vspace{-2pt}
+
+% ==============================================================================
+% RESEARCH INTERESTS
+% ==============================================================================
+\section{Research Interests}
+Deployment-safe autonomous navigation bridging \textbf{high-level vision-language / open-vocabulary navigation} and \textbf{low-level unstructured off-road traversability}. Specifically: runtime memory and safety gating for embodied policies, VLM verification and conformal-calibrated abstention, self-supervised traversability under dynamic contamination, and real-world mobile robot deployment.
+
+% ==============================================================================
+% EDUCATION
+% ==============================================================================
+\section{Education}
+
+\begin{tabularx}{\textwidth}{@{}X r@{}}
+  \textbf{Huazhong University of Science and Technology (HUST)}, Wuhan, China & \textbf{Sep. 2025 -- Present} \\
+  \textit{Ph.D. Student in Mechanical Engineering (Robotics \& Autonomous Navigation)} & \\
+\end{tabularx}
+\begin{itemize}
+  \item School of Mechanical Science and Engineering. Advisor: Prof. [Advisor Name]. % TODO: Fill in advisor name
+  \item Focus: Unified vision-language and unstructured off-road robot navigation with real-robot verification.
+\end{itemize}
+
+\vspace{4pt}
+
+% TODO: Fill in your M.S. and/or B.S. education details below (remove extra block if direct Ph.D.)
+\begin{tabularx}{\textwidth}{@{}X r@{}}
+  \textbf{[Previous University Name]}, [City], China & \textbf{Sep. 20XX -- Jun. 2025} \\
+  \textit{[B.S. / M.S.] in [Major, e.g., Mechanical Engineering / Automation / Robotics]} & GPA: [X.XX/4.00] \\
+\end{tabularx}
+
+% ==============================================================================
+% SELECTED MANUSCRIPTS & RESEARCH
+% ==============================================================================
+\section{Selected Research \& Manuscripts}
+
+\textbf{Whose Frames Are These? Source Filtering for Video Navigation Policies Under External Recovery}\\
+\me, [Co-authors] \hfill \badge{Under Review (IEEE RA-L), 2026}
+% TODO: Add Unlisted YouTube demo link below once uploaded
+% \;\cvlink{https://youtu.be/VIDEO_ID_1}{[Demo Video]}
+\begin{itemize}
+  \item Quantified how external recovery layers contaminate frozen video VLN memory: recovery frames occupy the newest history slot at 92\% of first handbacks, persist past 80 steps, and trigger 57.5\% copycat turn persistence.
+  \item Proposed \textbf{source filtering}, a training-free, parameter-free, 2.4\,$\mu$s provenance gate admitting only policy-issued frames; improved strict SR by +2.83 pp (R2R-CE, AwareVLN), +3.52 pp (RxR-CE), and +2.76 pp (FP16 Uni-NaVid), beating random deletion (+3.05 pp) and history clearing (+13.32 pp); validated over \textbf{36 blinded Scout Mini real-robot trials}.
+\end{itemize}
+
+\vspace{5pt}
+
+\textbf{Knowing When It Is Not There: Absent-Target-Aware Open-Vocabulary Object Search with VLM Stop Vetoes and Calibrated Give-Up}\\
+\me, [Co-authors] \hfill \badge{Manuscript, 2026}
+% \;\cvlink{https://youtu.be/VIDEO_ID_2}{[Demo Video]}
+\begin{itemize}
+  \item Built an absent-target HM3D-OVON benchmark (360 paired absent/present episodes across 36 unseen scenes) showing frontier navigators false-stop on look-alikes in 25.0\%--33.3\% of absent episodes and loop back within 1\,m after one-shot vetoes.
+  \item Designed \textbf{ABSENTNAV}, combining a three-view VLM stop veto, 3D spatial veto memory, and a \textbf{conformal-calibrated give-up rule} requiring no floor plan or detector error model; reduced absent false stops from 33.3\% to 6.0\% (frozen test split), transferred to MP3D (7/71 $\to$ 0) and VLFM (83\% $\to$ 31\%), and terminated 72\% of absent runs early within the $\alpha=0.1$ lost-success bound.
+\end{itemize}
+
+\vspace{5pt}
+
+\textbf{Poisoned Footprints: Dynamic-Object Contamination of Self-Calibrated Traversability Thresholds and a Label-Free Admission Gate}\\
+\me, [Co-authors] \hfill \badge{Manuscript, 2026}
+% \;\cvlink{https://youtu.be/VIDEO_ID_3}{[Demo Video]}
+\begin{itemize}
+  \item Proved a sharp Huber-mixture breakdown rule ($c \cdot a > \varepsilon$) explaining how 1--2\% dynamic-object contamination on driven-over footprints lifts self-calibrated obstacle thresholds from centimeters to meters on SemanticKITTI and RELLIS-3D.
+  \item Built a causal, label-free, CPU-only (26\,ms/frame) two-cue admission gate (pre-pass reference + recent local height rise) that removes tall-contaminant shifts across 83/83 unseen simulated worlds, reduces emergency-stop collisions from 240/240 to 0/240, and cuts 0.5--1.4\,m real-robot shifts to $\le$53\,mm for crossing/following pedestrians.
+\end{itemize}
+
+\vspace{5pt}
+
+% TODO: Replace the two placeholders below with your two ongoing projects
+\textbf{Ongoing Project 1: Bridging VLN / Open-Vocabulary Semantics with Unstructured Off-Road Navigation}\\
+\me, [Co-authors] \hfill \badge{In Progress, 2026--2027}
+\begin{itemize}
+  \item \textit{(Placeholder) 1--2 sentences summarizing the real-world bottleneck, core method, and current experimental milestone.}
+\end{itemize}
+
+\vspace{4pt}
+
+\textbf{Ongoing Project 2: [Project Title]}\\
+\me, [Co-authors] \hfill \badge{In Progress, 2026--2027}
+\begin{itemize}
+  \item \textit{(Placeholder) 1--2 sentences summarizing the problem, approach, and current experimental milestone.}
+\end{itemize}
+
+% ==============================================================================
+% REAL-ROBOT SYSTEMS & RESEARCH EXPERIENCE
+% ==============================================================================
+\section{Robotics Systems \& Deployment Experience}
+\begin{itemize}
+  \item \textbf{Real-World Ground Robot Platforms:} End-to-end deployment and field testing on AgileX Scout Mini mobile platforms equipped with Intel RealSense D435 RGB-D cameras and 16/64-beam 3D LiDARs in indoor offices and unstructured outdoor environments.
+  \item \textbf{Rigorous Evaluation Methodology:} Experienced in preregistered experimental protocols, scene-respecting bootstrap confidence intervals, blinded paired hardware trials, and explicit failure-boundary analysis.
+  \item \textbf{Prior Explorations (2024--2025):} Edge-efficient multimodal perception (network pruning and sparsity learning), 3D Gaussian Splatting scene reconstruction, and air--ground UGV/UAV perception and target tracking.
+\end{itemize}
+
+% ==============================================================================
+% TECHNICAL SKILLS
+% ==============================================================================
+\section{Technical Skills}
+\begin{tabularx}{\textwidth}{@{}l X@{}}
+  \textbf{Programming:} & Python, C++, LaTeX, Bash, Git, Linux (Ubuntu) \\
+  \textbf{Robotics \& Sim:} & ROS / ROS 2, Habitat, Matterport3D, HM3D-OVON, SemanticKITTI, RELLIS-3D, Gazebo \\
+  \textbf{ML \& Perception:} & PyTorch, Vision-Language Models (VLMs), Video VLN Policies, Open-Vocabulary Detection (OWLv2 / YOLO), LiDAR Point Cloud Processing, Conformal Prediction \& Statistical Calibration \\
+  \textbf{Hardware:} & AgileX Scout Mini UGV, Intel RealSense D435, 3D LiDAR, Jetson / Edge Inference \\
+\end{tabularx}
+
+% ==============================================================================
+% HONORS & AWARDS (Optional — uncomment or edit with your real awards)
+% ==============================================================================
+\section{Selected Honors \& Awards}
+\begin{tabularx}{\textwidth}{@{}X r@{}}
+  % TODO: Replace with your real scholarships, competition awards, or honors
+  \textbullet\;[e.g., First-Class Academic Scholarship, Huazhong University of Science and Technology] & [2025] \\
+  \textbullet\;[e.g., National / Provincial Robotics Competition Award] & [2024] \\
+\end{tabularx}
+
+\end{document}
