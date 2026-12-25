@@ -70,12 +70,8 @@
     \;\textbar\;
     \cvlink{https://taohk.github.io}{taohk.github.io}
     \;\textbar\;
-    % TODO: Replace with your actual GitHub, Google Scholar, and YouTube links
+    % TODO: Replace with your actual GitHub profile URL
     \cvlink{https://github.com/taohk}{GitHub}
-    \;\textbar\;
-    \cvlink{https://scholar.google.com/}{Google Scholar}
-    \;\textbar\;
-    \cvlink{https://youtube.com/}{Robot Demo Videos}
   }
 \end{center}
 
@@ -94,7 +90,7 @@ Deployment-safe autonomous navigation bridging \textbf{high-level vision-languag
 
 \begin{tabularx}{\textwidth}{@{}X r@{}}
   \textbf{Huazhong University of Science and Technology (HUST)}, Wuhan, China & \textbf{Sep. 2025 -- Present} \\
-  \textit{Ph.D. Student in Mechanical Engineering (Robotics \& Autonomous Navigation)} & \\
+  \textit{Ph.D. Student in Mechanical Engineering} & \\
 \end{tabularx}
 \begin{itemize}
   \item School of Mechanical Science and Engineering. Advisor: Prof. [Advisor Name]. % TODO: Fill in advisor name
@@ -110,14 +106,15 @@ Deployment-safe autonomous navigation bridging \textbf{high-level vision-languag
 \end{tabularx}
 
 % ==============================================================================
-% SELECTED MANUSCRIPTS & RESEARCH
+% SELECTED MANUSCRIPTS & RESEARCH (First Author on All Listed Works)
 % ==============================================================================
 \section{Selected Research \& Manuscripts}
+{\small\textcolor{muted}{\textit{First author on all manuscripts and projects listed below.}}}\vspace{4pt}
 
 \textbf{Whose Frames Are These? Source Filtering for Video Navigation Policies Under External Recovery}\\
-\me, [Co-authors] \hfill \badge{Under Review (IEEE RA-L), 2026}
-% TODO: Add Unlisted YouTube demo link below once uploaded
-% \;\cvlink{https://youtu.be/VIDEO_ID_1}{[Demo Video]}
+\me\ (First Author), \textit{et al.}
+\;\cvlink{https://youtu.be/Rc0NFlu8pc4}{[Demo Video]}
+\hfill \badge{Under Review (IEEE RA-L), 2026}
 \begin{itemize}
   \item Quantified how external recovery layers contaminate frozen video VLN memory: recovery frames occupy the newest history slot at 92\% of first handbacks, persist past 80 steps, and trigger 57.5\% copycat turn persistence.
   \item Proposed \textbf{source filtering}, a training-free, parameter-free, 2.4\,$\mu$s provenance gate admitting only policy-issued frames; improved strict SR by +2.83 pp (R2R-CE, AwareVLN), +3.52 pp (RxR-CE), and +2.76 pp (FP16 Uni-NaVid), beating random deletion (+3.05 pp) and history clearing (+13.32 pp); validated over \textbf{36 blinded Scout Mini real-robot trials}.
@@ -126,8 +123,9 @@ Deployment-safe autonomous navigation bridging \textbf{high-level vision-languag
 \vspace{5pt}
 
 \textbf{Knowing When It Is Not There: Absent-Target-Aware Open-Vocabulary Object Search with VLM Stop Vetoes and Calibrated Give-Up}\\
-\me, [Co-authors] \hfill \badge{Manuscript, 2026}
-% \;\cvlink{https://youtu.be/VIDEO_ID_2}{[Demo Video]}
+\me\ (First Author), \textit{et al.}
+\;\cvlink{https://youtu.be/6j-3lplz1Wg}{[Demo Video]}
+\hfill \badge{Manuscript, 2026}
 \begin{itemize}
   \item Built an absent-target HM3D-OVON benchmark (360 paired absent/present episodes across 36 unseen scenes) showing frontier navigators false-stop on look-alikes in 25.0\%--33.3\% of absent episodes and loop back within 1\,m after one-shot vetoes.
   \item Designed \textbf{ABSENTNAV}, combining a three-view VLM stop veto, 3D spatial veto memory, and a \textbf{conformal-calibrated give-up rule} requiring no floor plan or detector error model; reduced absent false stops from 33.3\% to 6.0\% (frozen test split), transferred to MP3D (7/71 $\to$ 0) and VLFM (83\% $\to$ 31\%), and terminated 72\% of absent runs early within the $\alpha=0.1$ lost-success bound.
@@ -136,8 +134,9 @@ Deployment-safe autonomous navigation bridging \textbf{high-level vision-languag
 \vspace{5pt}
 
 \textbf{Poisoned Footprints: Dynamic-Object Contamination of Self-Calibrated Traversability Thresholds and a Label-Free Admission Gate}\\
-\me, [Co-authors] \hfill \badge{Manuscript, 2026}
-% \;\cvlink{https://youtu.be/VIDEO_ID_3}{[Demo Video]}
+\me\ (First Author), \textit{et al.}
+\;\cvlink{https://youtu.be/aNBwgDwudUM}{[Demo Video]}
+\hfill \badge{Manuscript, 2026}
 \begin{itemize}
   \item Proved a sharp Huber-mixture breakdown rule ($c \cdot a > \varepsilon$) explaining how 1--2\% dynamic-object contamination on driven-over footprints lifts self-calibrated obstacle thresholds from centimeters to meters on SemanticKITTI and RELLIS-3D.
   \item Built a causal, label-free, CPU-only (26\,ms/frame) two-cue admission gate (pre-pass reference + recent local height rise) that removes tall-contaminant shifts across 83/83 unseen simulated worlds, reduces emergency-stop collisions from 240/240 to 0/240, and cuts 0.5--1.4\,m real-robot shifts to $\le$53\,mm for crossing/following pedestrians.
@@ -147,7 +146,7 @@ Deployment-safe autonomous navigation bridging \textbf{high-level vision-languag
 
 % TODO: Replace the two placeholders below with your two ongoing projects
 \textbf{Ongoing Project 1: Bridging VLN / Open-Vocabulary Semantics with Unstructured Off-Road Navigation}\\
-\me, [Co-authors] \hfill \badge{In Progress, 2026--2027}
+\me\ (First Author), \textit{et al.} \hfill \badge{In Progress, 2026--2027}
 \begin{itemize}
   \item \textit{(Placeholder) 1--2 sentences summarizing the real-world bottleneck, core method, and current experimental milestone.}
 \end{itemize}
@@ -155,7 +154,7 @@ Deployment-safe autonomous navigation bridging \textbf{high-level vision-languag
 \vspace{4pt}
 
 \textbf{Ongoing Project 2: [Project Title]}\\
-\me, [Co-authors] \hfill \badge{In Progress, 2026--2027}
+\me\ (First Author), \textit{et al.} \hfill \badge{In Progress, 2026--2027}
 \begin{itemize}
   \item \textit{(Placeholder) 1--2 sentences summarizing the problem, approach, and current experimental milestone.}
 \end{itemize}

@@ -1,6 +1,6 @@
 /* ==========================================================================
    Jon Barron–inspired Minimal Academic Homepage for Hongkang Tao
-   Zero external build tools, relative asset paths, fast & responsive.
+   Pure HTML + CSS, zero JS, relative asset paths, fast & responsive.
    ========================================================================== */
 
 :root {
@@ -80,13 +80,6 @@ a:focus {
   line-height: 1.2;
 }
 
-.cn-name {
-  font-size: 18px;
-  font-weight: 400;
-  color: var(--muted);
-  margin-left: 6px;
-}
-
 .affiliation {
   margin: 0 0 14px;
   font-size: 14.5px;
@@ -97,15 +90,6 @@ a:focus {
 .bio {
   margin: 0 0 10px;
   text-align: left;
-}
-
-.visiting-note {
-  margin-top: 10px;
-  padding: 8px 12px;
-  background: var(--soft-bg);
-  border-left: 3px solid var(--link);
-  border-radius: 0 4px 4px 0;
-  font-size: 14px;
 }
 
 .links {
@@ -121,16 +105,17 @@ a:focus {
 }
 
 .hero-photo {
-  flex: 0 0 180px;
-  width: 180px;
+  flex: 0 0 156px;
+  width: 156px;
 }
 
 .hero-photo img {
   display: block;
-  width: 180px;
-  height: 180px;
+  width: 156px;
+  height: 212px;
   object-fit: cover;
-  border-radius: 50%;
+  object-position: center top;
+  border-radius: 10px;
   border: 1px solid var(--border);
   box-shadow: 0 2px 10px rgba(0, 0, 0, 0.06);
 }
@@ -148,88 +133,13 @@ a:focus {
   letter-spacing: -0.01em;
 }
 
-.section-sub {
-  font-size: 14px;
-  font-weight: 400;
-  color: var(--muted);
-}
-
 .section-intro {
   margin: 0 0 16px;
   color: var(--muted);
   font-size: 14.5px;
 }
 
-/* ---------- 2. Featured Video Reel ---------- */
-.video-wrapper {
-  position: relative;
-  width: 100%;
-  aspect-ratio: 16 / 9;
-  border-radius: 8px;
-  overflow: hidden;
-  border: 1px solid var(--border);
-  background: #0f172a;
-}
-
-.video-wrapper iframe {
-  position: absolute;
-  inset: 0;
-  width: 100%;
-  height: 100%;
-  border: 0;
-}
-
-.video-placeholder {
-  position: absolute;
-  inset: 0;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  padding: 24px;
-  background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
-  color: #f8fafc;
-  text-align: center;
-}
-
-.video-placeholder-inner {
-  max-width: 520px;
-}
-
-.play-badge {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  width: 52px;
-  height: 52px;
-  border-radius: 50%;
-  background: rgba(255, 255, 255, 0.14);
-  border: 1px solid rgba(255, 255, 255, 0.28);
-  font-size: 20px;
-  margin-bottom: 12px;
-  padding-left: 3px;
-}
-
-.vp-title {
-  margin: 0 0 6px;
-  font-size: 17px;
-  font-weight: 600;
-}
-
-.vp-desc {
-  margin: 0;
-  font-size: 13.5px;
-  color: #cbd5e1;
-}
-
-.vp-desc code {
-  background: rgba(255, 255, 255, 0.12);
-  padding: 1px 5px;
-  border-radius: 4px;
-  font-size: 12.5px;
-  color: #e2e8f0;
-}
-
-/* ---------- 3. Research & Manuscripts ---------- */
+/* ---------- 2. Research & Manuscripts ---------- */
 .paper-list {
   display: flex;
   flex-direction: column;
@@ -344,7 +254,7 @@ a:focus {
   margin-bottom: 0;
 }
 
-/* ---------- 4. News & Education ---------- */
+/* ---------- 3. News & Education ---------- */
 .two-col {
   display: grid;
   grid-template-columns: 1.2fr 1fr;
@@ -413,13 +323,13 @@ a:focus {
   }
 
   .hero-photo {
-    flex: 0 0 140px;
-    width: 140px;
+    flex: 0 0 132px;
+    width: 132px;
   }
 
   .hero-photo img {
-    width: 140px;
-    height: 140px;
+    width: 132px;
+    height: 180px;
   }
 
   .paper-item {
